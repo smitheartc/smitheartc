@@ -2,7 +2,7 @@
 
 MS Software Engineering @ UT Dallas ('27) · Previous SWE Intern @ GoDaddy & USAA
 
-[Resume](https://github.com/smitheartc/resume-tracker/blob/main/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/caleb-smitheart-68b720290/) · [Email](mailto:smitheartc@gmail.com)
+[Resume](https://github.com/smitheartc/resume-tracker/blob/main/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/caleb-smitheart/) · [Email](mailto:smitheartc@gmail.com)
 
 ---
 
