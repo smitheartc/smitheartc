@@ -10,7 +10,7 @@ MS Software Engineering @ UT Dallas ('27) · Previous SWE Intern @ GoDaddy & USA
 Software engineer focused on cloud infrastructure, backend systems, and developer tooling. Currently finishing my M.S. in Software Engineering at the University of Texas at Dallas and looking for 2027 New Grad SWE roles.
 
 - **Previously:** Cloud Infrastructure Engineering Intern at **GoDaddy** (AWS automation, Python REST APIs, internal tooling) and SWE Intern at **USAA** (React, Spring Boot, CI/CD).
-- **Currently:** Exploring distributed systems, self-hosted infrastructure, and low-level Linux tooling.
+- **Currently:** Exploring distributed systems, self-hosted infrastructure, and finishing out Master's program.
 
 ### Tech Stack
 - **Languages:** Python, Java, Rust, JavaScript / TypeScript, SQL
