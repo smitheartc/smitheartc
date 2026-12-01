@@ -1,6 +1,6 @@
 ## Caleb Smitheart
 
-MS Software Engineering @ UT Dallas ('27) · Previously SWE Intern @ GoDaddy & USAA
+MS Software Engineering @ UT Dallas ('27) · Previous SWE Intern @ GoDaddy & USAA
 
 [Resume](./resume.pdf) · [LinkedIn](https://www.linkedin.com/in/caleb-smitheart-68b720290/) · [Email](mailto:smitheartc@gmail.com)
 
